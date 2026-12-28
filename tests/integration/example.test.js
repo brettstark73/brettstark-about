@@ -17,7 +17,7 @@ describe('API Service Integration Tests', () => {
   beforeAll(async () => {
     // Setup test database with real connection
     // testDb = await setupTestDatabase()
-    // testApp = createApp(testDb)
+    testApp = null; // replace with createApp(testDb)
 
     console.log('🔧 API Integration Test Setup:');
     console.log('  1. Initialize test database (PostgreSQL/MySQL/SQLite)');

@@ -7,7 +7,9 @@
     "moduleResolution": "nodenext",
     "target": "es2022",
     "lib": ["es2022", "dom"],
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "strict": false,
+    "types": ["node"]
   },
   "include": ["api/**/*.js", "server.js", "public/**/*.js"]
 }

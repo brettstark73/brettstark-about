@@ -11,12 +11,10 @@
  *   https://www.deque.com/axe/browser-extensions/
  */
 
-import { describe, it, expect, beforeAll, afterAll } from 'vitest';
+import { describe, it, expect, beforeAll } from 'vitest';
 
 // For component testing, use @axe-core/react or @axe-core/playwright
 // This example uses puppeteer for full page testing
-
-let browser;
 
 describe('Accessibility Tests', () => {
   beforeAll(async () => {
@@ -26,12 +24,6 @@ describe('Accessibility Tests', () => {
     // const page = await browser.newPage()
     // For now, this is a placeholder that passes
     // Replace with actual implementation based on your framework
-  });
-
-  afterAll(async () => {
-    if (browser) {
-      await browser.close();
-    }
   });
 
   it.skip('should have no critical accessibility violations on homepage', async () => {
