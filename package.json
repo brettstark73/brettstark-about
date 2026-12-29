@@ -32,7 +32,7 @@
     "type-check:all": "npm run type-check && npm run type-check:tests",
     "quality:check": "npm run type-check:all && npm run lint && npm run test",
     "quality:ci": "npm run quality:check && npm run security:audit",
-    "test:fast": "vitest run --reporter=basic --coverage=false",
+    "test:fast": "vitest run --coverage=false",
     "test:medium": "vitest run --reporter=basic --exclude='**/e2e/**' --exclude='**/integration/**'",
     "test:comprehensive": "vitest run && npm run lint && npm run format:check && npm run security:audit 2>/dev/null || true",
     "test:smart": "bash scripts/smart-test-strategy.sh",
@@ -58,11 +58,11 @@
   "author": "Brett Stark",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.22.2"
   },
   "volta": {
-    "node": "20.11.1",
-    "npm": "10.2.4"
+    "node": "24.24.0",
+    "npm": "11.21.3"
   },
   "dependencies": {
     "express": "^5.3.0",
