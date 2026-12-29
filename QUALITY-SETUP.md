@@ -4,7 +4,7 @@ This project uses a consistent, automated quality pipeline (Prettier, ESLint, St
 
 ## Prerequisites
 
-- Node 20
+- Node 24
   - nvm: `nvm install 20 && nvm use 20`
   - Volta: `volta install node@20.11.1 npm@10.2.4`
 
@@ -42,7 +42,7 @@ Pre‑commit hook runs lint‑staged on changed files automatically.
 
 ## CI Integration (GitHub Actions)
 
-The workflow `.github/workflows/quality.yml` runs on every push/PR with Node 20:
+The workflow `.github/workflows/quality.yml` runs on every push/PR with Node 24:
 
 - Prettier check
 - ESLint (zero warnings)
@@ -53,12 +53,12 @@ The workflow `.github/workflows/quality.yml` runs on every push/PR with Node 20:
 
 - Prefer auto‑detection of Node from `package.json` `engines` when deploying to Vercel.
 - Avoid hard‑coding a `runtime` in `vercel.json` unless verified against current Vercel docs — incorrect values can break deploys.
-- Local/CI Node 20 pinning (nvmrc/engines/Volta) is independent of Vercel’s Functions runtime.
+- Local/CI Node 24 pinning (nvmrc/engines/Volta) is independent of Vercel’s Functions runtime.
 
 ## Toolchain Pinning (Recommended)
 
 - `.nvmrc` with `20`
-- `package.json` → `"engines": { "node": ">=20" }`
+- `package.json` → `"engines": { "node": ">=22.22.2" }`
 - Optional Volta pin: `"volta": { "node": "20.11.1", "npm": "10.2.4" }`
 - `.npmrc` → `engine-strict = true`
 - Vercel functions (if used): `vercel.json` → `"functions": { "api/**.js": { "runtime": "nodejs20.x" } }`
