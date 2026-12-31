@@ -7,6 +7,7 @@
     "test": "npm test"
   },
   "testCommand": "npm test",
+  "install": "npm ci",
   "linearProject": "brettstark-about",
   "dailyBudgetUsd": 5
 }
